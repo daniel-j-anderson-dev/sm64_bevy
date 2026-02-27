@@ -1,0 +1,8 @@
+[package]
+name = "sm64_bevy"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.18.0"
+libsm64 = { git = "https://github.com/nickmass/libsm64-rust.git" }
